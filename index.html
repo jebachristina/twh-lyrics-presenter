@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183d36">
+<title>Tamil Worship Hub | Lyrics Presenter</title><link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">✝</span><span>Tamil Worship Hub<small>தமிழ் கிறிஸ்தவ பாடல்கள்</small></span></a><a class="site-link" href="https://tamilworshiphub.wordpress.com/songs/" target="_blank" rel="noopener">Website ↗</a></header>
+<main class="shell"><section class="intro"><p class="eyebrow">WORSHIP · WORDS · PRAISE</p><h1>Lyrics Presenter</h1><p class="lead">Choose a song from Tamil Worship Hub and present its lyrics clearly on any screen.</p><label class="search-label" for="search">Find a song</label><input id="search" type="search" placeholder="Search Tamil or English song title…" autocomplete="off"><p id="status" class="status" aria-live="polite">Loading songs from Tamil Worship Hub…</p></section><section id="songs" class="song-list" aria-label="Songs"></section><footer>Lyrics are loaded directly from publicly published song posts on Tamil Worship Hub.</footer></main>
+<dialog id="options" class="options-dialog"><form method="dialog" class="modal"><button class="close" value="cancel" aria-label="Close">×</button><p class="eyebrow">TAMIL WORSHIP HUB</p><h2>Presentation display options</h2><div class="choices">
+<label class="choice"><input type="radio" name="mode" value="fullscreen" checked><span><b>Full screen</b><small>Present on this screen, starting at the current verse.</small></span></label>
+<label class="choice"><input type="radio" name="mode" value="presenter"><span><b>Presenter view</b><small>Controls stay here; the deck opens on the other display.</small></span></label>
+<label class="choice"><input type="radio" name="mode" value="beginning"><span><b>Present from beginning</b><small>Start the slideshow at the first verse.</small></span></label></div><div class="modal-actions"><button class="cancel" value="cancel">Cancel</button><button id="start" class="start" value="default">Start presentation</button></div></form></dialog>
+<section id="stage" class="stage" hidden aria-label="Lyrics presentation"><div class="stage-top"><span id="stage-title"></span><span id="counter"></span></div><div id="verse" class="verse" aria-live="polite"></div><div class="stage-controls"><button id="prev">← Previous</button><button id="exit">Exit</button><button id="next">Next →</button></div><p class="key-help">← Previous verse · Next verse → · Esc Exit</p></section>
+<script src="assets/app.js"></script></body></html>
